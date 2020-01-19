@@ -1,1 +1,1 @@
-Welcome to the lxbot wiki!
+`lxbot` は `adapter` , `store` , `script` を自由に組み合わせて使用するbotフレームワークです。
