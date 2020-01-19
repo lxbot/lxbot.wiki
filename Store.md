@@ -16,6 +16,6 @@ Adapterが読み込まれ、かつ、 `Set` と `Get` が実装されている�
 
 `Script` がKVSに値を設定する場合に実行されます。
 
-- `func Reply(key string) interface{}`
+- `func Get(key string) interface{}`
 
 `Script` がKVSから値を取得する場合に実行されます。
