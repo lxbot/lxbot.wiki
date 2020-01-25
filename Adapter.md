@@ -5,7 +5,7 @@
 map[string]interface{}{
 	"user": map[string]interface{}{
 		"id": (string),
-		"room": (string),
+		"name": (string),
 	},
 	"room": map[string]interface{}{
 		"id": (string),
